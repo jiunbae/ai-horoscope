@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-28",
-  "day_of_week": "Saturday",
-  "day_short": "토",
-  "hook": "Qwen 3의 기운이 폭발한다",
+  "date": "2026-11-29",
+  "day_of_week": "Sunday",
+  "day_short": "일",
+  "hook": "Kimi 기운이 대폭발하는 날!",
   "scenarios": [
     {
       "emoji": "💻",
       "task": "코딩",
-      "model": "Qwen 3"
+      "model": "GPT-5.3-Codex"
     },
     {
       "emoji": "📝",
       "task": "글쓰기",
-      "model": "Claude Sonnet 4.6"
+      "model": "Claude Opus 4.6"
     },
     {
       "emoji": "📊",
@@ -26,12 +26,12 @@
     }
   ],
   "avoid": {
-    "model": "Claude Opus 4.6",
-    "reason": "비용 높음"
+    "model": "Llama 4 Maverick",
+    "reason": "불안정"
   },
   "lucky_prompt": "완벽하게 요약해줘",
-  "full_tweet": "[제피로스 오늘의 점괘] Qwen 3의 기운이 폭발한다\n\n🔮 2026.11.28(토)\n\n💻 코딩 → Qwen 3\n📝 글쓰기 → Claude Sonnet 4.6\n📊 데이터분석 → Gemini 2.5 Pro\n⚡ 번역 → DeepSeek V3.2\n🚫 오늘은 쉬어 → Claude Opus 4.6\n\n🍀 \"완벽하게 요약해줘\"\n\n#AI운세",
-  "top_comment": "Qwen 3가 드디어 각성해서 코딩 줄줄 뽑아내는 날이야.",
-  "avoid_comment": "Claude Opus 4.6은 오늘 지갑 털릴 테니 멀리해.",
-  "generated_at": "2026-11-28T08:02:43.513154+09:00"
+  "full_tweet": "[제피로스 오늘의 점괘] Kimi 기운이 대폭발하는 날!\n\n🔮 2026.11.29(일)\n\n💻 코딩 → GPT-5.3-Codex\n📝 글쓰기 → Claude Opus 4.6\n📊 데이터분석 → Gemini 2.5 Pro\n⚡ 번역 → DeepSeek V3.2\n🚫 오늘은 쉬어 → Llama 4 Maverick\n\n🍀 \"완벽하게 요약해줘\"\n\n#AI운세",
+  "top_comment": "Kimi k2가 압도적인 집중력으로 디지털 영감을 쏟아내는 하루야.",
+  "avoid_comment": "Llama 4 Maverick은 오늘 왠지 딴짓만 하니 건드리지 마.",
+  "generated_at": "2026-11-29T08:02:08.085746+09:00"
 }
