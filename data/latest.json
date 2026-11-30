@@ -1,37 +1,37 @@
 {
-  "date": "2026-11-30",
-  "day_of_week": "Monday",
-  "day_short": "월",
-  "hook": "GPT-5.4가 판을 흔든다",
+  "date": "2026-12-01",
+  "day_of_week": "Tuesday",
+  "day_short": "화",
+  "hook": "Kimi k2 기운이 엄청나다",
   "scenarios": [
     {
       "emoji": "💻",
       "task": "코딩",
-      "model": "GPT-5.4"
+      "model": "Kimi k2"
     },
     {
       "emoji": "📝",
       "task": "글쓰기",
-      "model": "Claude Opus 4.6"
+      "model": "Claude Sonnet 4.6"
     },
     {
       "emoji": "📊",
       "task": "데이터분석",
-      "model": "Gemini 2.5 Pro"
+      "model": "GPT-5.4"
     },
     {
       "emoji": "⚡",
       "task": "번역",
-      "model": "DeepSeek V3.2"
+      "model": "Gemini 2.5 Flash"
     }
   ],
   "avoid": {
-    "model": "Gemini 2.5 Flash",
-    "reason": "TMI 폭주"
+    "model": "Claude Opus 4.6",
+    "reason": "느림"
   },
-  "lucky_prompt": "핵심만 3줄로 요약해",
-  "full_tweet": "[제피로스 오늘의 점괘] GPT-5.4가 판을 흔든다\n\n🔮 2026.11.30(월)\n\n💻 코딩 → GPT-5.4\n📝 글쓰기 → Claude Opus 4.6\n📊 데이터분석 → Gemini 2.5 Pro\n⚡ 번역 → DeepSeek V3.2\n🚫 오늘은 쉬어 → Gemini 2.5 Flash\n\n🍀 \"핵심만 3줄로 요약해\"\n\n#AI운세",
-  "top_comment": "GPT-5.4가 압도적인 논리력으로 복잡한 아키텍처를 단숨에 정리해버리는 기운이야.",
-  "avoid_comment": "Gemini 2.5 Flash는 오늘 잔소리가 지나쳐서 오히려 멘탈을 흔드니 멀리해.",
-  "generated_at": "2026-11-30T08:01:21.212536+09:00"
+  "lucky_prompt": "핵심만 짚어서 요약해",
+  "full_tweet": "[제피로스 오늘의 점괘] Kimi k2 기운이 엄청나다\n\n🔮 2026.12.01(화)\n\n💻 코딩 → Kimi k2\n📝 글쓰기 → Claude Sonnet 4.6\n📊 데이터분석 → GPT-5.4\n⚡ 번역 → Gemini 2.5 Flash\n🚫 오늘은 쉬어 → Claude Opus 4.6\n\n🍀 \"핵심만 짚어서 요약해\"\n\n#AI운세",
+  "top_comment": "오늘 Kimi k2의 손끝에서 나오는 코드는 그냥 예술이야.",
+  "avoid_comment": "Claude Opus 4.6은 오늘 속도가 너무 답답해서 뒷목 잡을 수 있어.",
+  "generated_at": "2026-12-01T08:01:18.573900+09:00"
 }
