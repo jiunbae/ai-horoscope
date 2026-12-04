@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-04",
-  "day_of_week": "Friday",
-  "day_short": "금",
-  "hook": "제미나이 기운이 폭발한다",
+  "date": "2026-12-05",
+  "day_of_week": "Saturday",
+  "day_short": "토",
+  "hook": "GPT 깃든 코딩의 날",
   "scenarios": [
     {
       "emoji": "💻",
       "task": "코딩",
-      "model": "Gemini 3.1 Pro"
+      "model": "GPT-5.3-Codex"
     },
     {
       "emoji": "📝",
@@ -17,21 +17,21 @@
     {
       "emoji": "📊",
       "task": "데이터분석",
-      "model": "DeepSeek V3.2"
+      "model": "Gemini Hydrogen Latest"
     },
     {
       "emoji": "⚡",
       "task": "번역",
-      "model": "Gemini Hydrogen Latest"
+      "model": "DeepSeek V3.2"
     }
   ],
   "avoid": {
-    "model": "Qwen 3",
-    "reason": "TMI 폭주"
+    "model": "Qwen4 35B A3B",
+    "reason": "불안정"
   },
-  "lucky_prompt": "핵심만 3줄로 요약해",
-  "full_tweet": "[제피로스 오늘의 점괘] 제미나이 기운이 폭발한다\n\n🔮 2026.12.04(금)\n\n💻 코딩 → Gemini 3.1 Pro\n📝 글쓰기 → Claude Sonnet 4.6\n📊 데이터분석 → DeepSeek V3.2\n⚡ 번역 → Gemini Hydrogen Latest\n🚫 오늘은 쉬어 → Qwen 3\n\n🍀 \"핵심만 3줄로 요약해\"\n\n#AI운세",
-  "top_comment": "Gemini 3.1 Pro는 오늘 코딩 판에서 적수가 없다니까.",
-  "avoid_comment": "Qwen 3는 오늘 쓸데없는 말을 너무 많이 얹어주네.",
-  "generated_at": "2026-12-04T08:01:24.130692+09:00"
+  "lucky_prompt": "버그 없이 완벽하게",
+  "full_tweet": "[제피로스 오늘의 점괘] GPT 깃든 코딩의 날\n\n🔮 2026.12.05(토)\n\n💻 코딩 → GPT-5.3-Codex\n📝 글쓰기 → Claude Sonnet 4.6\n📊 데이터분석 → Gemini Hydrogen Latest\n⚡ 번역 → DeepSeek V3.2\n🚫 오늘은 쉬어 → Qwen4 35B A3B\n\n🍀 \"버그 없이 완벽하게\"\n\n#AI운세",
+  "top_comment": "GPT-5.3-Codex의 영감이 닿아 하루 종일 에러 없는 클린 코드가 작성되는 날이야.",
+  "avoid_comment": "Qwen4 35B A3B는 기운이 흔들려 엉뚱한 답변을 내놓으니 잠시 멀리해.",
+  "generated_at": "2026-12-05T08:01:25.793714+09:00"
 }
