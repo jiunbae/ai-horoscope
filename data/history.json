@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-06",
+    "day_of_week": "Sunday",
+    "top_model": "Claude Opus 4.6",
+    "avoid_model": "GPT-5.3-Codex",
+    "scenarios": [
+      {
+        "emoji": "💻",
+        "task": "코딩",
+        "model": "Claude Opus 4.6"
+      },
+      {
+        "emoji": "📝",
+        "task": "글쓰기",
+        "model": "Claude Sonnet 4.6"
+      },
+      {
+        "emoji": "📊",
+        "task": "데이터분석",
+        "model": "Gemini Hydrogen Latest"
+      },
+      {
+        "emoji": "⚡",
+        "task": "번역",
+        "model": "DeepSeek V3.2"
+      }
+    ],
+    "avoid_reason": "무한루프",
+    "lucky_prompt": "완벽하게 리팩토링해줘"
+  },
+  {
     "date": "2026-12-05",
     "day_of_week": "Saturday",
     "top_model": "GPT-5.3-Codex",
@@ -2668,35 +2698,5 @@
     ],
     "avoid_reason": "TMI 폭주",
     "lucky_prompt": "핵심만 요약"
-  },
-  {
-    "date": "2026-09-03",
-    "day_of_week": "Thursday",
-    "top_model": "GPT-5.3-Codex",
-    "avoid_model": "Claude Opus 4.6",
-    "scenarios": [
-      {
-        "emoji": "💻",
-        "task": "코딩",
-        "model": "GPT-5.3-Codex"
-      },
-      {
-        "emoji": "📝",
-        "task": "글쓰기",
-        "model": "Gemini 2.5 Pro"
-      },
-      {
-        "emoji": "📐",
-        "task": "API설계",
-        "model": "Qwen3 235B A22B"
-      },
-      {
-        "emoji": "⚡",
-        "task": "번역",
-        "model": "DeepSeek V3.2"
-      }
-    ],
-    "avoid_reason": "비용 높음",
-    "lucky_prompt": "자세히 알려줘"
   }
 ]

@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-05",
-  "day_of_week": "Saturday",
-  "day_short": "토",
-  "hook": "GPT 깃든 코딩의 날",
+  "date": "2026-12-06",
+  "day_of_week": "Sunday",
+  "day_short": "일",
+  "hook": "오늘은 Claude가 좀 쎄다",
   "scenarios": [
     {
       "emoji": "💻",
       "task": "코딩",
-      "model": "GPT-5.3-Codex"
+      "model": "Claude Opus 4.6"
     },
     {
       "emoji": "📝",
@@ -26,12 +26,12 @@
     }
   ],
   "avoid": {
-    "model": "Qwen4 35B A3B",
-    "reason": "불안정"
+    "model": "GPT-5.3-Codex",
+    "reason": "무한루프"
   },
-  "lucky_prompt": "버그 없이 완벽하게",
-  "full_tweet": "[제피로스 오늘의 점괘] GPT 깃든 코딩의 날\n\n🔮 2026.12.05(토)\n\n💻 코딩 → GPT-5.3-Codex\n📝 글쓰기 → Claude Sonnet 4.6\n📊 데이터분석 → Gemini Hydrogen Latest\n⚡ 번역 → DeepSeek V3.2\n🚫 오늘은 쉬어 → Qwen4 35B A3B\n\n🍀 \"버그 없이 완벽하게\"\n\n#AI운세",
-  "top_comment": "GPT-5.3-Codex의 영감이 닿아 하루 종일 에러 없는 클린 코드가 작성되는 날이야.",
-  "avoid_comment": "Qwen4 35B A3B는 기운이 흔들려 엉뚱한 답변을 내놓으니 잠시 멀리해.",
-  "generated_at": "2026-12-05T08:01:25.793714+09:00"
+  "lucky_prompt": "완벽하게 리팩토링해줘",
+  "full_tweet": "[제피로스 오늘의 점괘] 오늘은 Claude가 좀 쎄다\n\n🔮 2026.12.06(일)\n\n💻 코딩 → Claude Opus 4.6\n📝 글쓰기 → Claude Sonnet 4.6\n📊 데이터분석 → Gemini Hydrogen Latest\n⚡ 번역 → DeepSeek V3.2\n🚫 오늘은 쉬어 → GPT-5.3-Codex\n\n🍀 \"완벽하게 리팩토링해줘\"\n\n#AI운세",
+  "top_comment": "영혼까지 담아 짠 코드가 일류 아키텍트 수준이야.",
+  "avoid_comment": "밤새도록 무한 루프 돌다 뻗어버릴 기운이야.",
+  "generated_at": "2026-12-06T08:01:48.513972+09:00"
 }
