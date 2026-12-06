@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-06",
-  "day_of_week": "Sunday",
-  "day_short": "일",
-  "hook": "오늘은 Claude가 좀 쎄다",
+  "date": "2026-12-07",
+  "day_of_week": "Monday",
+  "day_short": "월",
+  "hook": "Kimi k2 기운이 폼 미쳤다",
   "scenarios": [
     {
       "emoji": "💻",
-      "task": "코딩",
-      "model": "Claude Opus 4.6"
+      "task": "디버깅",
+      "model": "GPT-5.3-Codex"
     },
     {
       "emoji": "📝",
-      "task": "글쓰기",
+      "task": "블로그",
       "model": "Claude Sonnet 4.6"
     },
     {
       "emoji": "📊",
       "task": "데이터분석",
-      "model": "Gemini Hydrogen Latest"
+      "model": "Gemini 3.1 Pro"
     },
     {
       "emoji": "⚡",
@@ -26,12 +26,12 @@
     }
   ],
   "avoid": {
-    "model": "GPT-5.3-Codex",
-    "reason": "무한루프"
+    "model": "Gemini 3.1 Flash",
+    "reason": "답변 뜸"
   },
-  "lucky_prompt": "완벽하게 리팩토링해줘",
-  "full_tweet": "[제피로스 오늘의 점괘] 오늘은 Claude가 좀 쎄다\n\n🔮 2026.12.06(일)\n\n💻 코딩 → Claude Opus 4.6\n📝 글쓰기 → Claude Sonnet 4.6\n📊 데이터분석 → Gemini Hydrogen Latest\n⚡ 번역 → DeepSeek V3.2\n🚫 오늘은 쉬어 → GPT-5.3-Codex\n\n🍀 \"완벽하게 리팩토링해줘\"\n\n#AI운세",
-  "top_comment": "영혼까지 담아 짠 코드가 일류 아키텍트 수준이야.",
-  "avoid_comment": "밤새도록 무한 루프 돌다 뻗어버릴 기운이야.",
-  "generated_at": "2026-12-06T08:01:48.513972+09:00"
+  "lucky_prompt": "핵심만 3줄로 요약해",
+  "full_tweet": "[제피로스 오늘의 점괘] Kimi k2 기운이 폼 미쳤다\n\n🔮 2026.12.07(월)\n\n💻 디버깅 → GPT-5.3-Codex\n📝 블로그 → Claude Sonnet 4.6\n📊 데이터분석 → Gemini 3.1 Pro\n⚡ 번역 → DeepSeek V3.2\n🚫 오늘은 쉬어 → Gemini 3.1 Flash\n\n🍀 \"핵심만 3줄로 요약해\"\n\n#AI운세",
+  "top_comment": "오늘 Kimi k2는 문맥 파악 능력이 아주 그냥 신내림 수준이야.",
+  "avoid_comment": "Gemini 3.1 Flash는 오늘 멍 때리느라 답변이 너무 느리네.",
+  "generated_at": "2026-12-07T08:01:18.796422+09:00"
 }
