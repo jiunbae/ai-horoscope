@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-12",
+    "day_of_week": "Saturday",
+    "top_model": "Qwen4 35B A3B",
+    "avoid_model": "GPT-5.3-Codex",
+    "scenarios": [
+      {
+        "emoji": "💻",
+        "task": "코딩",
+        "model": "Qwen4 35B A3B"
+      },
+      {
+        "emoji": "📝",
+        "task": "글쓰기",
+        "model": "Claude Sonnet 4.6"
+      },
+      {
+        "emoji": "📊",
+        "task": "데이터분석",
+        "model": "DeepSeek V3.2"
+      },
+      {
+        "emoji": "⚡",
+        "task": "번역",
+        "model": "GPT-5.4"
+      }
+    ],
+    "avoid_reason": "무한루프",
+    "lucky_prompt": "출력 형식 고정해줘"
+  },
+  {
     "date": "2026-12-11",
     "day_of_week": "Friday",
     "top_model": "Grok 3",
@@ -2668,35 +2698,5 @@
     ],
     "avoid_reason": "TMI 폭주",
     "lucky_prompt": "핵심만 요약"
-  },
-  {
-    "date": "2026-09-10",
-    "day_of_week": "Thursday",
-    "top_model": "GPT-5.3-Codex",
-    "avoid_model": "Claude Sonnet 4.6",
-    "scenarios": [
-      {
-        "emoji": "💻",
-        "task": "코딩",
-        "model": "GPT-5.3-Codex"
-      },
-      {
-        "emoji": "📝",
-        "task": "글쓰기",
-        "model": "Claude Opus 4.6"
-      },
-      {
-        "emoji": "📊",
-        "task": "데이터분석",
-        "model": "DeepSeek V3.2"
-      },
-      {
-        "emoji": "⚡",
-        "task": "번역",
-        "model": "Gemini 2.5 Flash"
-      }
-    ],
-    "avoid_reason": "느려",
-    "lucky_prompt": "핵심만 뽑아줘"
   }
 ]
