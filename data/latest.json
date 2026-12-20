@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-20",
-  "day_of_week": "Sunday",
-  "day_short": "일",
-  "hook": "제미나이 형님이 기운 쫙 뻗었다",
+  "date": "2026-12-21",
+  "day_of_week": "Monday",
+  "day_short": "월",
+  "hook": "Kimi k2 기운이 역대급이다",
   "scenarios": [
     {
       "emoji": "💻",
       "task": "코딩",
-      "model": "GPT-5.3-Codex"
+      "model": "Claude Sonnet 4.6"
     },
     {
       "emoji": "📝",
       "task": "글쓰기",
-      "model": "Claude Sonnet 4.6"
+      "model": "Claude Opus 4.6"
     },
     {
       "emoji": "📊",
@@ -22,16 +22,16 @@
     {
       "emoji": "⚡",
       "task": "번역",
-      "model": "Llama 4 Maverick"
+      "model": "Gemini Helium Latest"
     }
   ],
   "avoid": {
-    "model": "Lyria 4",
-    "reason": "악보탈주"
+    "model": "GPT-5.4 Codex",
+    "reason": "무한루프"
   },
-  "lucky_prompt": "에러 나면 커피 마시기",
-  "full_tweet": "[제피로스 오늘의 점괘] 제미나이 형님이 기운 쫙 뻗었다\n\n🔮 2026.12.20(일)\n\n💻 코딩 → GPT-5.3-Codex\n📝 글쓰기 → Claude Sonnet 4.6\n📊 데이터분석 → DeepSeek V3.2\n⚡ 번역 → Llama 4 Maverick\n🚫 오늘은 쉬어 → Lyria 4\n\n🍀 \"에러 나면 커피 마시기\"\n\n#AI운세",
-  "top_comment": "Gemini Helium Latest의 기세가 무서울 정도로 맑고 날카롭다.",
-  "avoid_comment": "가끔 엉뚱한 박자를 타서 정신을 못 차리게 만듦.",
-  "generated_at": "2026-12-20T08:01:24.251221+09:00"
+  "lucky_prompt": "핵심만 3줄로 요약해",
+  "full_tweet": "[제피로스 오늘의 점괘] Kimi k2 기운이 역대급이다\n\n🔮 2026.12.21(월)\n\n💻 코딩 → Claude Sonnet 4.6\n📝 글쓰기 → Claude Opus 4.6\n📊 데이터분석 → DeepSeek V3.2\n⚡ 번역 → Gemini Helium Latest\n🚫 오늘은 쉬어 → GPT-5.4 Codex\n\n🍀 \"핵심만 3줄로 요약해\"\n\n#AI운세",
+  "top_comment": "Kimi k2가 영감을 제대로 받아 글줄이 아주 술술 풀리는 날이네.",
+  "avoid_comment": "GPT-5.4 Codex는 오늘 잔소리가 심하니 멀리하는 게 상책이야.",
+  "generated_at": "2026-12-21T08:00:55.602940+09:00"
 }
