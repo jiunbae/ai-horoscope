@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-27",
-  "day_of_week": "Sunday",
-  "day_short": "일",
-  "hook": "Claude Sonnet의 영감이 폭발한다",
+  "date": "2026-12-28",
+  "day_of_week": "Monday",
+  "day_short": "월",
+  "hook": "빛의 속도로 코딩하는 날",
   "scenarios": [
     {
       "emoji": "💻",
       "task": "코딩",
-      "model": "Claude Sonnet 4.6"
+      "model": "Claude Sonnet 5.6"
     },
     {
       "emoji": "📝",
       "task": "글쓰기",
-      "model": "Claude Opus 4.6"
+      "model": "GPT-5.4"
     },
     {
       "emoji": "📊",
@@ -22,16 +22,16 @@
     {
       "emoji": "⚡",
       "task": "번역",
-      "model": "GPT-5.4"
+      "model": "Claude Opus 4.6"
     }
   ],
   "avoid": {
-    "model": "Gemini 3.1 Flash",
-    "reason": "답답함"
+    "model": "Claude Opus 5.6",
+    "reason": "비용 높음"
   },
-  "lucky_prompt": "핵심만 3줄로 요약해줘",
-  "full_tweet": "[제피로스 오늘의 점괘] Claude Sonnet의 영감이 폭발한다\n\n🔮 2026.12.27(일)\n\n💻 코딩 → Claude Sonnet 4.6\n📝 글쓰기 → Claude Opus 4.6\n📊 데이터분석 → DeepSeek V3.2\n⚡ 번역 → GPT-5.4\n🚫 오늘은 쉬어 → Gemini 3.1 Flash\n\n🍀 \"핵심만 3줄로 요약해줘\"\n\n#AI운세",
-  "top_comment": "복잡한 로직도 Sonnet 손에 들어가면 예술이 되는 날이네.",
-  "avoid_comment": "오늘따라 헛소리가 늘어서 속 터질 수 있으니 멀리해.",
-  "generated_at": "2026-12-27T08:00:43.214610+09:00"
+  "lucky_prompt": "한 큐에 짜줘",
+  "full_tweet": "[제피로스 오늘의 점괘] 빛의 속도로 코딩하는 날\n\n🔮 2026.12.28(월)\n\n💻 코딩 → Claude Sonnet 5.6\n📝 글쓰기 → GPT-5.4\n📊 데이터분석 → DeepSeek V3.2\n⚡ 번역 → Claude Opus 4.6\n🚫 오늘은 쉬어 → Claude Opus 5.6\n\n🍀 \"한 큐에 짜줘\"\n\n#AI운세",
+  "top_comment": "Gemini 3.1 Flash의 기운이 깃들어 탭을 누르기도 전에 코드가 완성되는 기적을 맛볼 것이다.",
+  "avoid_comment": "비용 폭탄 맞기 딱 좋은 날이니 지갑 단속 단단히 해라.",
+  "generated_at": "2026-12-28T08:10:32.011410+09:00"
 }
